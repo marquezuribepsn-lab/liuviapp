@@ -320,20 +320,6 @@
   </div>
   <table id="cliTable"><thead><tr><th>Nombre</th><th>DNI / CUIT</th><th>Teléfono</th><th>Cuenta</th><th>Compras</th><th>Total comprado</th><th>Última compra</th></tr></thead><tbody></tbody></table>
   <p class="muted" id="cliNote" style="margin:8px 2px"></p>
-  <dialog id="cliDialog">
-    <form id="cliForm" method="dialog">
-      <h2 id="cliTitle">Cliente</h2>
-      <label>Nombre y apellido <input name="name" required maxlength="120"></label>
-      <div class="grid2">
-        <label>DNI / CUIT <input name="doc" maxlength="30" inputmode="numeric"></label>
-        <label>Teléfono <input name="phone" maxlength="40" inputmode="tel"></label>
-      </div>
-      <label>Correo <input name="email" type="email" maxlength="120"></label>
-      <label>Nota (talle, gustos, aclaraciones) <input name="note" maxlength="300"></label>
-      <div id="cliError" class="neg"></div>
-      <div class="row end"><button type="button" id="cliCancel" class="ghost">Cancelar</button><button class="primary">Guardar</button></div>
-    </form>
-  </dialog>
   <dialog id="cliDetail" class="wide">
     <div class="row"><h2 id="cdName" style="margin:0"></h2><span class="grow"></span><button type="button" id="cdClose" class="ghost">Cerrar</button></div>
     <p class="muted" id="cdInfo"></p>
@@ -799,6 +785,20 @@
     <label>Nota (opcional) <input id="retNote" maxlength="200" placeholder="Motivo del cambio, etc."></label>
     <div id="retError" class="neg"></div>
     <div class="row end"><button type="button" id="retCancel" class="ghost">Cancelar</button><button class="primary" id="retOk">Confirmar</button></div>
+  </form>
+</dialog>
+<dialog id="cliDialog">
+  <form id="cliForm" method="dialog">
+    <h2 id="cliTitle">Cliente</h2>
+    <label>Nombre y apellido <input name="name" required maxlength="120"></label>
+    <div class="grid2">
+      <label>DNI / CUIT <input name="doc" maxlength="30" inputmode="numeric"></label>
+      <label>Teléfono <input name="phone" maxlength="40" inputmode="tel"></label>
+    </div>
+    <label>Correo <input name="email" type="email" maxlength="120"></label>
+    <label>Nota (talle, gustos, aclaraciones) <input name="note" maxlength="300"></label>
+    <div id="cliError" class="neg"></div>
+    <div class="row end"><button type="button" id="cliCancel" class="ghost">Cancelar</button><button class="primary">Guardar</button></div>
   </form>
 </dialog>
 <dialog id="layDialog" class="wide">
